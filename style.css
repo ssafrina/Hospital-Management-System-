@@ -1,0 +1,188 @@
+
+/* GENERAL */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: white;
+}
+
+.section-padding {
+    padding: 70px 0;
+}
+
+h2 {
+    color: indigo;
+    font-weight: bold;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: white;
+    padding: 15px;
+    box-shadow: 0 2px 8px lavender;
+}
+
+.navbar-brand {
+    color: indigo;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: black;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: purple;
+}
+
+.login-btn {
+    background-color: indigo;
+    color: white;
+    border-radius: 20px;
+}
+
+
+/* HOME SECTION */
+
+.home {
+    background-color: lavender;
+    padding: 80px 0;
+}
+
+.home h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: indigo;
+}
+
+.home h1 span {
+    color: purple;
+}
+
+.home p {
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.home-img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+
+/* BUTTONS */
+
+.main-btn {
+    background-color: indigo;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.main-btn:hover {
+    background-color: purple;
+    color: white;
+}
+
+.learn-btn {
+    border: 2px solid indigo;
+    color: indigo;
+    border-radius: 25px;
+}
+
+
+/* DEPARTMENTS */
+
+.departments {
+    background-color: white;
+}
+
+.department-card {
+    background-color: lavender;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.department-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px thistle;
+}
+
+
+/* SERVICES */
+
+.services {
+    background-color: lavender;
+}
+
+.service-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+
+/* LOGIN SECTION */
+
+.login-section {
+    background-color: white;
+}
+
+.login-card {
+    background-color: lavender;
+    padding: 35px 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.login-card h3 {
+    color: indigo;
+    margin-bottom: 20px;
+}
+
+
+/* CONTACT */
+
+.contact {
+    background-color: lavender;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .home h1 {
+        font-size: 35px;
+    }
+
+    .home-img {
+        margin-top: 30px;
+    }
+
+}
